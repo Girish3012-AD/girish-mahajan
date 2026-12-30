@@ -4,7 +4,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig({
   appType: 'spa',
-  base: '/MyPortfolio/',
+  base: '/girish-mahajan/',
   plugins: [react(), tailwindcss()],
   server: {
     port: 3000,
