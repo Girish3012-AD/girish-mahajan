@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting…</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // Preserve SPA subpath on GitHub Pages (https://<user>.github.io/MyPortfolio/)
+    (function () {
+      var repoBase = "/MyPortfolio/";
+      var l = window.location;
+      if (l.pathname.indexOf(repoBase) === 0) {
+        var rest = l.pathname.slice(repoBase.length).replace(/^\/+/, "");
+        var target = repoBase + (rest ? "#" + rest : "") + l.search + l.hash;
+        l.replace(target);
+      } else {
+        l.replace(repoBase);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirecting to <a href="/MyPortfolio/">portfolio</a>…</p>
+</body>
+</html>

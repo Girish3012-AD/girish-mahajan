@@ -1,0 +1,15 @@
+{
+  "username": "Girish3012-AD",
+  "status": "awaiting_sync",
+  "lastUpdated": null,
+  "currentlyBuilding": "AureoleBI (synthetic manufacturing BI platform) & Data Analyst portfolio",
+  "publicRepos": null,
+  "mergedPRs": null,
+  "followers": null,
+  "activityByYear": {
+    "2026": [],
+    "2025": [],
+    "2024": []
+  },
+  "note": "Populated automatically by the daily GitHub Actions workflow (.github/workflows/deploy.yml) with zero tokens exposed in browser code."
+}

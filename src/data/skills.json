@@ -1,0 +1,66 @@
+[
+  {
+    "group": "Programming",
+    "skills": [
+      { "name": "Python", "projectSlug": "aureolebi", "proofLabel": "AureoleBI", "status": "CONFIRMED" },
+      { "name": "Java", "projectSlug": "aureolebi", "proofLabel": "Core / DSA", "status": "NEEDS VERIFICATION" },
+      { "name": "SQL", "projectSlug": "aureolebi", "proofLabel": "AureoleBI", "status": "CONFIRMED" },
+      { "name": "JavaScript", "projectSlug": "digital-complaint-box", "proofLabel": "Complaint Box", "status": "CONFIRMED" },
+      { "name": "HTML", "projectSlug": "digital-complaint-box", "proofLabel": "Complaint Box", "status": "CONFIRMED" },
+      { "name": "CSS", "projectSlug": "digital-complaint-box", "proofLabel": "Complaint Box", "status": "CONFIRMED" }
+    ]
+  },
+  {
+    "group": "Data Analytics",
+    "skills": [
+      { "name": "Excel / Advanced Excel", "projectSlug": "aureolebi", "proofLabel": "Spreadsheet ETL", "status": "NEEDS VERIFICATION" },
+      { "name": "Pandas", "projectSlug": "academic-management-system", "proofLabel": "Academic Mgmt", "status": "CONFIRMED" },
+      { "name": "NumPy", "projectSlug": "customer-churn-retention", "proofLabel": "Churn Pipeline", "status": "NEEDS VERIFICATION" },
+      { "name": "OpenPyXL", "projectSlug": "aureolebi", "proofLabel": "Excel Automation", "status": "NEEDS VERIFICATION" },
+      { "name": "Data Cleaning & EDA", "projectSlug": "aureolebi", "proofLabel": "AureoleBI", "status": "CONFIRMED" },
+      { "name": "Data Visualization", "projectSlug": "customer-churn-retention", "proofLabel": "Churn / BI", "status": "NEEDS VERIFICATION" },
+      { "name": "Power BI / Tableau", "projectSlug": "aureolebi", "proofLabel": "BI Roadmap", "status": "PLANNED" }
+    ]
+  },
+  {
+    "group": "Development",
+    "skills": [
+      { "name": "Flask", "projectSlug": "academic-management-system", "proofLabel": "Academic Mgmt", "status": "CONFIRMED" },
+      { "name": "FastAPI", "projectSlug": "mock-interviewer", "proofLabel": "MockInterviewer", "status": "CONFIRMED" },
+      { "name": "Streamlit", "projectSlug": "customer-churn-retention", "proofLabel": "Churn Pipeline", "status": "NEEDS VERIFICATION" },
+      { "name": "React", "projectSlug": "aureolebi", "proofLabel": "AureoleBI", "status": "CONFIRMED" },
+      { "name": "Next.js", "projectSlug": "creatorhub", "proofLabel": "CreatorHub", "status": "NEEDS VERIFICATION" },
+      { "name": "REST APIs", "projectSlug": "aureolebi", "proofLabel": "AureoleBI", "status": "CONFIRMED" }
+    ]
+  },
+  {
+    "group": "Databases",
+    "skills": [
+      { "name": "MySQL", "projectSlug": "mock-interviewer", "proofLabel": "MockInterviewer", "status": "CONFIRMED" },
+      { "name": "PostgreSQL", "projectSlug": "aureolebi", "proofLabel": "AureoleBI Target", "status": "CONFIRMED" },
+      { "name": "SQLite", "projectSlug": "digital-complaint-box", "proofLabel": "Complaint Box", "status": "CONFIRMED" }
+    ]
+  },
+  {
+    "group": "AI / ML",
+    "skills": [
+      { "name": "Machine Learning", "projectSlug": "academic-management-system", "proofLabel": "Academic Mgmt", "status": "CONFIRMED" },
+      { "name": "Deep Learning", "projectSlug": "graphguard-ai", "proofLabel": "GraphGuard AI", "status": "NEEDS VERIFICATION" },
+      { "name": "Generative AI & LLMs", "projectSlug": "mock-interviewer", "proofLabel": "MockInterviewer", "status": "CONFIRMED" },
+      { "name": "NLP", "projectSlug": "mock-interviewer", "proofLabel": "Transcript Eval", "status": "NEEDS VERIFICATION" },
+      { "name": "Computer Vision", "projectSlug": "satquery-ai", "proofLabel": "SATQuery AI", "status": "CONFIRMED" },
+      { "name": "Model Deployment", "projectSlug": "graphguard-ai", "proofLabel": "ONNX / API", "status": "NEEDS VERIFICATION" }
+    ]
+  },
+  {
+    "group": "Tools",
+    "skills": [
+      { "name": "Git & GitHub", "projectSlug": "i-labs-initiatives", "proofLabel": "Public Repos", "status": "CONFIRMED" },
+      { "name": "VS Code", "projectSlug": "aureolebi", "proofLabel": "Workflow", "status": "CONFIRMED" },
+      { "name": "Docker", "projectSlug": "mock-interviewer", "proofLabel": "MockInterviewer", "status": "CONFIRMED" },
+      { "name": "Postman", "projectSlug": "aureolebi", "proofLabel": "API Testing", "status": "NEEDS VERIFICATION" },
+      { "name": "AWS", "projectSlug": "satquery-ai", "proofLabel": "Cloud Profile", "status": "NEEDS VERIFICATION" },
+      { "name": "Google AI Studio", "projectSlug": "mock-interviewer", "proofLabel": "Gemini API", "status": "CONFIRMED" }
+    ]
+  }
+]
