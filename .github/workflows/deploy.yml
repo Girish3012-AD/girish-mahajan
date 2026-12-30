@@ -2,10 +2,7 @@ name: Deploy Portfolio to GitHub Pages
 
 on:
   push:
-    branches: ["master", "main"]
-  schedule:
-    # Daily sync at 03:00 UTC to refresh GitHub repos and contribution data
-    - cron: "0 3 * * *"
+    branches: ["fina"]
   workflow_dispatch:
 
 permissions:
@@ -25,23 +22,45 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Setup Node.js
+        if: hashFiles('bun.lock', 'bun.lockb') == '' && hashFiles('package-lock.json') != ''
         uses: actions/setup-node@v4
         with:
           node-version: 22
 
-      - name: Install dependencies
-        run: npm install --no-audit --no-fund
+      - name: Setup Bun
+        if: hashFiles('bun.lock', 'bun.lockb') != ''
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Install dependencies (bun)
+        if: hashFiles('bun.lock', 'bun.lockb') != ''
+        run: bun install --frozen-lockfile
+
+      - name: Install dependencies (npm)
+        if: hashFiles('bun.lock', 'bun.lockb') == '' && hashFiles('package-lock.json') != ''
+        run: npm ci
 
       - name: Fetch daily GitHub stats (no tokens in browser code)
         env:
           GITHUB_USERNAME: Girish3012-AD
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/fetch-github-stats.mjs
+        run: |
+          if [ -f bun.lock ] || [ -f bun.lockb ]; then
+            bun run scripts/fetch-github-stats.mjs
+          else
+            node scripts/fetch-github-stats.mjs
+          fi
 
       - name: Build static bundle for GitHub Pages
         env:
           GITHUB_PAGES: "true"
-        run: npm run build
+        run: |
+          if [ -f bun.lock ] || [ -f bun.lockb ]; then
+            bun run build
+          else
+            npm run build
+          fi
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
